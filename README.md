@@ -55,6 +55,9 @@ This Landing Page was built with standard web technologies, prioritizing perform
 |---|---|---|
 | Mauricio Sebastian Castillo Yataco | U202113229 | Software Engineer |
 | Ochoa Prado, Enrique Augusto       | U202411222 | Software Engineer |
+| Alvar Lucas Córdova | — | Software Engineer |
+| Giuseppe Adrián Villanueva Rodríguez | U20221C554 | Software Engineer |
+| Diego Rances Rojas Huaranga | — | Software Engineer |
 
 
 > Software Engineering students at **Universidad Peruana de Ciencias Aplicadas (UPC)**.

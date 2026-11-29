@@ -140,13 +140,17 @@ window.BEVTRACE_I18N = {
 
     'team.eyebrow': 'CodeCraft',
     'team.title': 'El equipo detrás de BevTrace',
-    'team.lede': 'Dos estudiantes de Ingeniería de Software de la UPC construyendo BevTrace de principio a fin.',
+    'team.lede': 'Cinco estudiantes de Ingeniería de Software de la UPC construyendo BevTrace de principio a fin.',
     'member.role': 'Ingeniería de Software',
     'member1.bio': 'Miembro del equipo CodeCraft en el desarrollo de BevTrace.',
     'member2.bio': 'Miembro del equipo CodeCraft en el desarrollo de BevTrace.',
+    'member3.bio': 'Miembro del equipo CodeCraft en el desarrollo de BevTrace.',
+    'member4.bio': 'Miembro del equipo CodeCraft en el desarrollo de BevTrace.',
+    'member5.bio': 'Miembro del equipo CodeCraft en el desarrollo de BevTrace.',
 
     'contact.title': '¿Listo para eliminar las mermas de tu cadena de distribución?',
     'contact.paragraph': 'BevTrace centraliza inventarios, despachos y trazabilidad IoT en un solo sistema, desde el almacén hasta el destino final.',
+    'cta.viewPlans': 'Ver planes',
 
     'footer.tagline': 'Un proyecto de <strong>CodeCraft</strong>: plataforma SaaS de trazabilidad inteligente para distribución de bebidas.',
     'footer.colProduct': 'Producto',
@@ -304,13 +308,17 @@ window.BEVTRACE_I18N = {
 
     'team.eyebrow': 'CodeCraft',
     'team.title': 'The team behind BevTrace',
-    'team.lede': 'Two Software Engineering students at UPC building BevTrace from start to finish.',
+    'team.lede': 'Five Software Engineering students at UPC building BevTrace from start to finish.',
     'member.role': 'Software Engineering',
     'member1.bio': 'Member of the CodeCraft team building BevTrace.',
     'member2.bio': 'Member of the CodeCraft team building BevTrace.',
+    'member3.bio': 'Member of the CodeCraft team building BevTrace.',
+    'member4.bio': 'Member of the CodeCraft team building BevTrace.',
+    'member5.bio': 'Member of the CodeCraft team building BevTrace.',
 
     'contact.title': 'Ready to eliminate shrinkage from your distribution chain?',
     'contact.paragraph': 'BevTrace centralizes inventory, dispatches and IoT traceability in one system, from the warehouse to the final destination.',
+    'cta.viewPlans': 'See plans',
 
     'footer.tagline': 'A project by <strong>CodeCraft</strong>: a smart traceability SaaS platform for beverage distribution.',
     'footer.colProduct': 'Product',

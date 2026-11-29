@@ -49,7 +49,9 @@
       <span></span><span></span>
     </button>
   </div>
+</header>
 
+<!-- Menú móvil fuera del header: el backdrop-filter del header (al hacer scroll) recortaba aquí los elementos position:fixed -->
   <div class="drawer-backdrop" data-drawer-backdrop></div>
   <aside class="drawer" data-drawer>
     <button class="drawer__close" type="button" data-drawer-close data-i18n-attr="aria-label:nav.close" aria-label="Cerrar menú">&times;</button>
@@ -67,7 +69,6 @@
     </nav>
     <a href="https://bev-trace-front-end.vercel.app" class="btn btn--primary" data-i18n="cta.primary">Probar BevTrace</a>
   </aside>
-</header>
 
 <!-- ═════════ HERO ═════════ -->
 <section class="hero" id="home">
@@ -466,7 +467,7 @@
     <div class="section-head" data-reveal>
       <p class="eyebrow eyebrow--light" data-i18n="team.eyebrow">CodeCraft</p>
       <h2 class="section-title" data-i18n="team.title">El equipo detrás de BevTrace</h2>
-      <p class="section-lede" data-i18n="team.lede">Dos estudiantes de Ingeniería de Software de la UPC construyendo BevTrace de principio a fin.</p>
+      <p class="section-lede" data-i18n="team.lede">Cinco estudiantes de Ingeniería de Software de la UPC construyendo BevTrace de principio a fin.</p>
     </div>
 
     <div class="team__layout">
@@ -475,6 +476,9 @@
           <div class="video-slot__cover video-slot__cover--team" aria-hidden="true">
             <img src="assets/team/mauricio.jpg" alt="" />
             <img src="assets/team/enrique.jpg" alt="" />
+            <img src="assets/team/alvar.jpg" alt="" />
+            <img src="assets/team/giuseppe.jpg" alt="" />
+            <img src="assets/team/diego.jpg" alt="" />
           </div>
           <div class="video-slot__shade video-slot__shade--soft"></div>
           <button type="button" class="video-slot__play" data-video-play data-i18n-attr="aria-label:video.play" aria-label="Reproducir video">
@@ -506,6 +510,33 @@
             <p data-i18n="member2.bio">Miembro del equipo CodeCraft en el desarrollo de BevTrace.</p>
           </div>
         </article>
+
+        <article class="team-card" data-reveal>
+          <img class="team-card__photo" src="assets/team/alvar.jpg" alt="Alvar Lucas Córdova" />
+          <div class="team-card__info">
+            <h3>Alvar Lucas Córdova</h3>
+            <span class="team-card__role" data-i18n="member.role">Ingeniería de Software</span>
+            <p data-i18n="member3.bio">Miembro del equipo CodeCraft en el desarrollo de BevTrace.</p>
+          </div>
+        </article>
+
+        <article class="team-card" data-reveal>
+          <img class="team-card__photo" src="assets/team/giuseppe.jpg" alt="Giuseppe Adrián Villanueva Rodríguez" />
+          <div class="team-card__info">
+            <h3>Giuseppe Adrián Villanueva Rodríguez</h3>
+            <span class="team-card__role" data-i18n="member.role">Ingeniería de Software</span>
+            <p data-i18n="member4.bio">Miembro del equipo CodeCraft en el desarrollo de BevTrace.</p>
+          </div>
+        </article>
+
+        <article class="team-card" data-reveal>
+          <img class="team-card__photo" src="assets/team/diego.jpg" alt="Diego Rances Rojas Huaranga" />
+          <div class="team-card__info">
+            <h3>Diego Rances Rojas Huaranga</h3>
+            <span class="team-card__role" data-i18n="member.role">Ingeniería de Software</span>
+            <p data-i18n="member5.bio">Miembro del equipo CodeCraft en el desarrollo de BevTrace.</p>
+          </div>
+        </article>
       </div>
     </div>
   </div>
@@ -517,6 +548,14 @@
     <span class="final-cta__logo" data-reveal><img src="assets/logos/logo-full-white.png" alt="BevTrace" /></span>
     <h2 data-reveal data-i18n="contact.title">¿Listo para eliminar las mermas de tu cadena de distribución?</h2>
     <p data-reveal data-i18n="contact.paragraph">BevTrace centraliza inventarios, despachos y trazabilidad IoT en un solo sistema, desde el almacén hasta el destino final.</p>
+    <div class="cta-group cta-group--center" data-reveal>
+      <span class="magnetic-target" data-magnetic data-magnetic-max="14">
+        <a href="https://bev-trace-front-end.vercel.app" class="btn btn--primary" data-hover data-i18n="cta.primary">Probar BevTrace</a>
+      </span>
+      <span class="magnetic-target" data-magnetic data-magnetic-max="14">
+        <a href="#planes" class="btn btn--ghost-dark" data-hover data-i18n="cta.viewPlans">Ver planes</a>
+      </span>
+    </div>
   </div>
 </section>
 
