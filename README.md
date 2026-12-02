@@ -8,9 +8,10 @@
 
 Our solution integrates **IoT telemetry** from transport units (temperature, humidity, GPS and connectivity) with an automated **rules engine** that detects anomalies, opens incidents and keeps a complete **batch and pallet traceability history**, all in real time.
 
-BevTrace targets two key roles in the beverage supply chain:
+BevTrace targets three key roles in the beverage supply chain:
 - **Logistics Managers**, who plan dispatches, supervise routes and review operational KPIs.
 - **Warehouse Operators**, who register inventory, validate cargo and scan pallets.
+- **Platform Administrators**, who approve new accounts, grant or revoke permissions and manage the subscription.
 
 ---
 
