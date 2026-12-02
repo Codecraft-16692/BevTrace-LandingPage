@@ -13,7 +13,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contacto',
     'nav.open': 'Abrir menú',
     'nav.close': 'Cerrar menú',
-    'cta.primary': 'Probar BevTrace',
+    'cta.primary': 'Comenzar',
     'cta.howItWorks': 'Ver cómo funciona',
 
     'hero.eyebrow': 'SaaS logístico · Equipo CodeCraft',
@@ -181,7 +181,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contact',
     'nav.open': 'Open menu',
     'nav.close': 'Close menu',
-    'cta.primary': 'Try BevTrace',
+    'cta.primary': 'Get started',
     'cta.howItWorks': 'See how it works',
 
     'hero.eyebrow': 'Logistics SaaS · CodeCraft Team',
