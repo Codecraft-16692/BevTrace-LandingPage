@@ -13,7 +13,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contacto',
     'nav.open': 'Abrir menú',
     'nav.close': 'Cerrar menú',
-    'cta.primary': 'Probar BevTrace',
+    'cta.primary': 'Comenzar',
     'cta.howItWorks': 'Ver cómo funciona',
 
     'hero.eyebrow': 'SaaS logístico · Equipo CodeCraft',
@@ -150,7 +150,7 @@ window.BEVTRACE_I18N = {
 
     'contact.title': '¿Listo para eliminar las mermas de tu cadena de distribución?',
     'contact.paragraph': 'BevTrace centraliza inventarios, despachos y trazabilidad IoT en un solo sistema, desde el almacén hasta el destino final.',
-    'cta.viewPlans': 'Ver planes',
+    'cta.goToApp': 'Ir a la aplicación',
 
     'footer.tagline': 'Un proyecto de <strong>CodeCraft</strong>: plataforma SaaS de trazabilidad inteligente para distribución de bebidas.',
     'footer.colProduct': 'Producto',
@@ -181,7 +181,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contact',
     'nav.open': 'Open menu',
     'nav.close': 'Close menu',
-    'cta.primary': 'Try BevTrace',
+    'cta.primary': 'Get started',
     'cta.howItWorks': 'See how it works',
 
     'hero.eyebrow': 'Logistics SaaS · CodeCraft Team',
@@ -318,7 +318,7 @@ window.BEVTRACE_I18N = {
 
     'contact.title': 'Ready to eliminate shrinkage from your distribution chain?',
     'contact.paragraph': 'BevTrace centralizes inventory, dispatches and IoT traceability in one system, from the warehouse to the final destination.',
-    'cta.viewPlans': 'See plans',
+    'cta.goToApp': 'Go to the application',
 
     'footer.tagline': 'A project by <strong>CodeCraft</strong>: a smart traceability SaaS platform for beverage distribution.',
     'footer.colProduct': 'Product',
