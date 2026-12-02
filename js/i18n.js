@@ -13,7 +13,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contacto',
     'nav.open': 'Abrir menú',
     'nav.close': 'Cerrar menú',
-    'cta.primary': 'Probar BevTrace',
+    'cta.primary': 'Comenzar',
     'cta.howItWorks': 'Ver cómo funciona',
 
     'hero.eyebrow': 'SaaS logístico · Equipo CodeCraft',
@@ -79,8 +79,8 @@ window.BEVTRACE_I18N = {
     'feature6.desc': 'KPIs de mermas, despachos y trazabilidad consolidados para decidir con datos.',
 
     'segments.eyebrow': 'Para quién es',
-    'segments.title': 'Dos perfiles, un solo sistema',
-    'segments.lede': 'Quien decide la compra y quien opera la plataforma cada día.',
+    'segments.title': 'Tres perfiles, un solo sistema',
+    'segments.lede': 'Quien decide la compra, quien opera la plataforma cada día y quien administra el acceso.',
     'seg1.tag': 'Quien decide',
     'seg1.title': 'Jefes y Gerentes de Logística',
     'seg1.profile': '35–55 años · Ing. Industrial / Administración',
@@ -93,6 +93,12 @@ window.BEVTRACE_I18N = {
     'seg2.li1': 'Necesitan herramientas rápidas que no entorpezcan su trabajo físico.',
     'seg2.li2': 'Usan escáneres y antenas de lectura masiva para validar la carga antes del despacho.',
     'seg2.li3': 'Buscan interfaces claras que eliminen el conteo manual repetitivo.',
+    'seg3.tag': 'Quien administra',
+    'seg3.title': 'Administradores de la plataforma',
+    'seg3.profile': 'Responsable de BevTrace dentro de la organización',
+    'seg3.li1': 'Necesitan controlar quién accede a la plataforma y con qué rol.',
+    'seg3.li2': 'Aprueban las cuentas nuevas, conceden o revocan permisos y gestionan la suscripción y sus pagos.',
+    'seg3.li3': 'Buscan mantener el acceso de la operación bajo control sin depender de soporte técnico.',
     'segments.prev': 'Anterior',
     'segments.next': 'Siguiente',
 
@@ -150,7 +156,7 @@ window.BEVTRACE_I18N = {
 
     'contact.title': '¿Listo para eliminar las mermas de tu cadena de distribución?',
     'contact.paragraph': 'BevTrace centraliza inventarios, despachos y trazabilidad IoT en un solo sistema, desde el almacén hasta el destino final.',
-    'cta.viewPlans': 'Ver planes',
+    'cta.goToApp': 'Ir a la aplicación',
 
     'footer.tagline': 'Un proyecto de <strong>CodeCraft</strong>: plataforma SaaS de trazabilidad inteligente para distribución de bebidas.',
     'footer.colProduct': 'Producto',
@@ -181,7 +187,7 @@ window.BEVTRACE_I18N = {
     'nav.contact': 'Contact',
     'nav.open': 'Open menu',
     'nav.close': 'Close menu',
-    'cta.primary': 'Try BevTrace',
+    'cta.primary': 'Get started',
     'cta.howItWorks': 'See how it works',
 
     'hero.eyebrow': 'Logistics SaaS · CodeCraft Team',
@@ -247,8 +253,8 @@ window.BEVTRACE_I18N = {
     'feature6.desc': 'Shrinkage, dispatch and traceability KPIs consolidated so you can decide with data.',
 
     'segments.eyebrow': 'Who it’s for',
-    'segments.title': 'Two profiles, one system',
-    'segments.lede': 'The person who decides the purchase and the person who runs the platform every day.',
+    'segments.title': 'Three profiles, one system',
+    'segments.lede': 'The person who decides the purchase, the person who runs the platform every day and the person who manages access.',
     'seg1.tag': 'The decision-maker',
     'seg1.title': 'Logistics Managers and Supervisors',
     'seg1.profile': 'Ages 35–55 · Industrial Engineering / Business Administration',
@@ -261,6 +267,12 @@ window.BEVTRACE_I18N = {
     'seg2.li1': 'Need fast tools that don’t get in the way of their physical work.',
     'seg2.li2': 'Use scanners and bulk-read antennas to validate the load before dispatch.',
     'seg2.li3': 'Look for clear interfaces that remove repetitive manual counting.',
+    'seg3.tag': 'The administrator',
+    'seg3.title': 'Platform Administrators',
+    'seg3.profile': 'Person in charge of BevTrace within the organization',
+    'seg3.li1': 'Need to control who accesses the platform and with which role.',
+    'seg3.li2': 'Approve new accounts, grant or revoke permissions and manage the subscription and its payments.',
+    'seg3.li3': 'Look to keep the operation’s access under control without depending on technical support.',
     'segments.prev': 'Previous',
     'segments.next': 'Next',
 
@@ -318,7 +330,7 @@ window.BEVTRACE_I18N = {
 
     'contact.title': 'Ready to eliminate shrinkage from your distribution chain?',
     'contact.paragraph': 'BevTrace centralizes inventory, dispatches and IoT traceability in one system, from the warehouse to the final destination.',
-    'cta.viewPlans': 'See plans',
+    'cta.goToApp': 'Go to the application',
 
     'footer.tagline': 'A project by <strong>CodeCraft</strong>: a smart traceability SaaS platform for beverage distribution.',
     'footer.colProduct': 'Product',
