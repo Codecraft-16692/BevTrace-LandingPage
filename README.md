@@ -34,6 +34,7 @@ BevTrace targets three key roles in the beverage supply chain:
 - **KPI Analytics Dashboard:** OTIF, Fill Rate, ERI, inventory rotation and shrinkage, with CSV report export.
 - **Role-Based Access:** Separate experiences for Administrator, Logistics Manager and Warehouse Operator.
 - **Internationalization (i18n):** Full support for **English (EN)** and **Spanish (ES)** via `data-i18n` attributes and a language switcher.
+- **Legal Pages:** Terms of Service and Privacy Policy in `legal/terminos.html` and `legal/privacidad.html`, linked from the footer.
 
 ---
 
@@ -59,6 +60,33 @@ This Landing Page was built with standard web technologies, prioritizing perform
 - **Google Fonts** — Typography.
 - **Flexbox / CSS Grid** — Responsive and modular layout.
 - **Vercel** — Static hosting.
+
+---
+
+## Running Locally
+
+No installation is needed. Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8080
+# open http://localhost:8080
+```
+
+## Repository Structure
+
+```
+BevTrace-LandingPage/
+├── index.html          # landing page
+├── legal/
+│   ├── terminos.html   # terms of service
+│   └── privacidad.html # privacy policy
+├── css/styles.css      # styles and design tokens
+├── js/
+│   ├── i18n.js         # EN / ES dictionary
+│   ├── main.js         # navigation, language switcher and page behavior
+│   └── legal.js        # behavior of the legal pages
+└── assets/             # logos, team photos and media
+```
 
 ---
 
