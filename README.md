@@ -54,8 +54,8 @@ Annual billing has a 20% discount. Prices are references for the academic projec
 This Landing Page was built with standard web technologies, prioritizing performance, accessibility and internationalization:
 
 - **HTML5 & CSS3** — Page structure and styling with CSS custom properties for consistent branding.
-- **Vanilla JavaScript** — Interactivity: language switching, accordion, plan billing toggle, scroll-reveal animations and sticky header.
-- **Font Awesome 5** — Iconography.
+- **Vanilla JavaScript** — Interactivity: language switching, profile slider, plan billing toggle, scroll-reveal animations and sticky header.
+- **Inline SVG** — Icons and illustrations.
 - **Google Fonts** — Typography.
 - **Flexbox / CSS Grid** — Responsive and modular layout.
 - **Vercel** — Static hosting.
