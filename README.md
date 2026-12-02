@@ -12,6 +12,15 @@ BevTrace targets two key roles in the beverage supply chain:
 
 ---
 
+## Live Site
+
+| Product | URL |
+|---|---|
+| Landing page | https://bev-trace-landing-page.vercel.app |
+| Web application | https://bev-trace-front-end.vercel.app |
+
+---
+
 ## Key Features
 
 - **Inventory Management:** Product catalog, batch intake by code, shrinkage logging and reconciliation with discrepancy detection.
@@ -27,12 +36,13 @@ BevTrace targets two key roles in the beverage supply chain:
 
 ## Subscription Plans
 
-| Plan | Price | Best For |
+| Plan | Monthly price | Best for |
 |---|---|---|
-| **Essential** | <$/299 month> | <Small and medium distributors> |
-| **Professional** | <$/699 month> | <Large distributors and logistics operators> |
+| **Essential** | S/ 299 | Small regional distributors looking to digitize basic tracking |
+| **Professional** | S/ 699 | Growing mid-size beverage plants that need full visibility |
+| **Enterprise** | Custom | Global logistics infrastructure with custom integrations and on-site support |
 
-<Both plans include a discount with annual billing.>
+Annual billing has a 20% discount. Prices are references for the academic project.
 
 ---
 
@@ -54,10 +64,10 @@ This Landing Page was built with standard web technologies, prioritizing perform
 | Name | Code | Role |
 |---|---|---|
 | Mauricio Sebastian Castillo Yataco | U202113229 | Software Engineer |
-| Ochoa Prado, Enrique Augusto       | U202411222 | Software Engineer |
-| Alvar Lucas Córdova | — | Software Engineer |
+| Enrique Augusto Ochoa Prado | U202411222 | Software Engineer |
+| Alvar Lucas Córdova | U202324461 | Software Engineer |
 | Giuseppe Adrián Villanueva Rodríguez | U20221C554 | Software Engineer |
-| Diego Rances Rojas Huaranga | — | Software Engineer |
+| Diego Rances Rojas Huaranga | U20241E096 | Software Engineer |
 
 
 > Software Engineering students at **Universidad Peruana de Ciencias Aplicadas (UPC)**.
